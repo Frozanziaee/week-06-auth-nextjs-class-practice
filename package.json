@@ -1,0 +1,21 @@
+{
+  "name": "authjs-nextauth-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A classroom-friendly Next.js App Router project demonstrating Auth.js / NextAuth authentication.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "next": "latest",
+    "next-auth": "5.0.0-beta.31",
+    "react": "latest",
+    "react-dom": "latest"
+  },
+  "devDependencies": {
+    "eslint": "latest",
+    "eslint-config-next": "latest"
+  }
+}
